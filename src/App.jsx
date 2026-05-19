@@ -6,9 +6,10 @@ import {
   FaInstagram,
   // FaGlobe,
   FaTelegram,
+  FaSnapchat,
 } from "react-icons/fa";
 
-import pic from "./assets/myself2.jpeg";
+import pic from "./assets/myself3.jpeg";
 
 const App = () => {
   const links = [
@@ -18,30 +19,35 @@ const App = () => {
     //   icon: <FaGlobe className="text-xl sm:text-2xl text-current" />,
     // },
     {
+      title: "Snapchat",
+      url: "https://www.snapchat.com/add/only_arman18",
+      icon: <FaSnapchat className="text-xl sm:text-2xl text-current animate-bounce" />,
+    },
+    {
       title: "GitHub",
       url: "https://github.com/Mdarman18",
-      icon: <FaGithub className="text-xl sm:text-2xl text-current" />,
+      icon: <FaGithub className="text-xl sm:text-2xl text-current animate-spin" />,
     },
     {
       title: "LinkedIn",
       url: "https://www.linkedin.com/in/md-imran-006751392/",
-      icon: <FaLinkedin className="text-xl sm:text-2xl text-current" />,
+      icon: <FaLinkedin className="text-xl sm:text-2xl text-current animate-ping" />,
     },
     {
       title: "Instagram",
       url: "https://www.instagram.com/only_arman18/",
-      icon: <FaInstagram className="text-xl sm:text-2xl text-current" />,
+      icon: <FaInstagram className="text-xl sm:text-2xl text-current animate-bounce" />,
     },
     {
       title: "Telegram",
       url: "https://t.me/only_arman18",
-      icon: <FaTelegram className="text-xl sm:text-2xl text-current" />,
+      icon: <FaTelegram className="text-xl sm:text-2xl text-current animate-spin" />,
     },
   ];
 
   return (
-    <div className="min-h-screen bg-linear-to-br from-slate-900 via-slate-800 to-slate-900 text-white flex flex-col items-center justify-center px-3 sm:px-4 md:px-6 py-6 sm:py-10">
-      <div className="w-full max-w-sm sm:max-w-md bg-white/10 backdrop-blur-lg rounded-2xl sm:rounded-3xl shadow-2xl border border-white/10 p-5 sm:p-8">
+    <div className="min-h-screen bg-linear-to-br from-slate-600 via-slate-700 to-slate-600 text-white flex flex-col items-center justify-center px-3 sm:px-4 md:px-6 py-6 sm:py-10">
+      <div className="w-full bg-[url('./assets/myself.jpeg')] bg-cover bg-center max-w-sm sm:max-w-md bg-white/10 backdrop-blur-lg rounded-2xl sm:rounded-3xl shadow-2xl border border-white/10 p-5 sm:p-8">
         {/* Profile Section */}
         <div className="flex flex-col items-center text-center">
           <img
