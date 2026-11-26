@@ -8,7 +8,7 @@ import {
 import { FiCopy, FiCheck, FiShare2, FiMapPin } from "react-icons/fi";
 
 const PROFILE_URL = "https://mdarman.dev";
-const AVATAR_URL = "/src/assets/myself2.jpeg"; // put your image in /public/images/
+const AVATAR_URL = "/src/assets/myself2.jpeg"; 
 
 const EASE_OUT = [0.16, 1, 0.3, 1];
 const PROFILE_NAME = "Md Imran";
