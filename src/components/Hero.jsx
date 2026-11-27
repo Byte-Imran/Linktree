@@ -8,7 +8,7 @@ import {
 } from "framer-motion";
 import { FiCopy, FiCheck, FiShare2, FiMapPin } from "react-icons/fi";
 
-const PROFILE_URL = "https://mdarman.dev";
+const PROFILE_URL = "https://linktree-y1fp.vercel.app";
 // const AVATAR_URL = "/src/assets/myself.jpeg";
 
 const EASE_OUT = [0.16, 1, 0.3, 1];
