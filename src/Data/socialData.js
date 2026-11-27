@@ -2,6 +2,7 @@ import {
   FaGithub,
   FaInstagram,
   FaLinkedin,
+  FaSnapchat,
   FaTelegram,
   FaWhatsapp,
   FaXTwitter,
@@ -43,6 +44,11 @@ export const socialLinks = [
     name: "X",
     url: "https://x.com/mdarman_dev",
     icon: FaXTwitter,
+  },
+  {
+    name: "Snapchat",
+    url: "https://www.snapchat.com/add/byte_imran18",
+    icon: FaSnapchat,
   },
   {
     name: "Telegram",
